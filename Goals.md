@@ -1,11 +1,11 @@
-##Short Term Goals
+## Short Term Goals
 - Web interface User accounts
 - Bulk credential change by teams
 - Domain credentials
-##Ongoing Goals
+## Ongoing Goals
 - Better polling modules
 - Performance optimization
-##Long Term Goals
+## Long Term Goals
 - Change Engine IP between checks
 - Configure Engine from web interface
 - Import/Export config from web interface
