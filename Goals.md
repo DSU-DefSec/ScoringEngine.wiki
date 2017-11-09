@@ -2,6 +2,7 @@
 - Web interface User accounts
 - Bulk credential change by teams
 - Domain credentials
+- Nicer graph of results w/ SLA violations
 ## Ongoing Goals
 - Better polling modules
 - Performance optimization
@@ -10,5 +11,5 @@
 - Configure Engine from web interface
 - Import/Export config from web interface
 - Export result logs
-- Nicer graph of results w/ SLA violations
 - Functionality for other types of competitions
+- Testing infrastructure
