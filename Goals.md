@@ -12,4 +12,5 @@
 - Import/Export config from web interface
 - Export result logs
 - Functionality for other types of competitions
+- Team self-registration
 - Testing infrastructure
